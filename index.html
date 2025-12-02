@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JavaScript Project </title>
+<link href= "jsstyles.css" rel= "stylesheet" type="text/css"></head>
+</head>
+
+<body>
+
+<div class= "pagebox">
+<header><h1>Merry Christmas!</h1></header>
+
+<br>
+
+<section>
+<h3>Now that Thanksgiving has passed, it is officially the Christmas Season!</h3>
+</section>
+
+<br>
+
+<section style="background-color: #e8cd63;">
+<h3>Wait for 3 PM for the lights to turn on</h3>
+</section>
+
+<br/>
+
+<script>
+var current=new Date()
+var day_night=current.getHours()
+if(day_night<=15)
+document.write("<img class='timepic' src='images/sun.svg'>")
+else 
+document.write("<img class='timepic' src='images/moon.svg'>")
+</script>
+
+</body>
+</html>
+
